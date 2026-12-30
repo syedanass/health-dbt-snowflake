@@ -17,6 +17,6 @@ select
     birthdate, city, state,
     valid_from,
     valid_to,
-    case when valid_to is null then 'Y' else 'N' end as is_cur,
+    {{ cur_flag('valid_to') }} as is_cur,
     case when op = 'D' then 'Y' else 'N' end as is_del
 from hist
