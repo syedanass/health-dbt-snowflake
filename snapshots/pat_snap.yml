@@ -1,0 +1,7 @@
+snapshots:
+  - name: pat_snap
+    relation: ref('stg_patients')
+    config:
+      unique_key: patient_id
+      strategy: check
+      check_cols: [first_name, last_name, gender, birthdate, city, state, is_del]

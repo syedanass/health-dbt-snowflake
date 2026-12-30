@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    database: HEALTH
+    schema: RAW
+    tables:
+      - name: patients
+      - name: patient_changes
+      - name: claims
